@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>YT Loop</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>YT Loop</h1>
+      <span id="status-dot" class="dot" title="Loop status"></span>
+    </header>
+
+    <section id="no-video" class="hidden">
+      <p>Open a YouTube video to use this.</p>
+    </section>
+
+    <section id="controls" class="hidden">
+      <div class="marker-row">
+        <button id="set-start" class="marker">Set Start</button>
+        <span id="start-display" class="time">—</span>
+      </div>
+      <div class="marker-row">
+        <button id="set-end" class="marker">Set End</button>
+        <span id="end-display" class="time">—</span>
+      </div>
+
+      <button id="toggle" class="primary" disabled>Enable Loop</button>
+      <button id="clear" class="ghost">Clear markers</button>
+
+      <p class="hint">
+        Loop runs until you switch videos. Markers don't carry over to the next
+        video — set them again on the new page.
+      </p>
+    </section>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
